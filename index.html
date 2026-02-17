@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Age Category Checker</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="app__header">
+        <h1>Age Category Checker</h1>
+        <p class="app__tag">Enter an age — to determine the category.</p>
+      </header>
+
+      <form id="ageForm" class="card" aria-label="Age checker form">
+        <div class="row">
+          <label for="age" class="label">Age</label>
+          <input
+            id="age"
+            name="age"
+            type="number"
+            inputmode="numeric"
+            min="0"
+            max="150"
+            placeholder="e.g. 29"
+            required
+          />
+        </div>
+
+        <button type="submit" class="btn">Check</button>
+
+        <div id="result" class="result" aria-live="polite">
+          Result will appear here.
+        </div>
+      </form>
+    </main>
+    <script src="index.js"></script>
+  </body>
+</html>
